@@ -130,7 +130,7 @@ export default function HeroSection() {
         >
           
           <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 backdrop-blur-md">
-            <span className="w-2 h-2 rounded-full bg-blue-500 animate-pulse" />
+            
             <span className="text-xs text-blue-300 font-medium uppercase tracking-wider">
               Available for Freelance & Full-time
             </span>

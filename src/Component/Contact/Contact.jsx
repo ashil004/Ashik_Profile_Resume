@@ -45,7 +45,7 @@ export default function Contact() {
     .then((result) => {
       console.log("Email successfully sent!", result.text);
       alert("⚡ Thank you! Your message has been sent successfully.");
-      // ফর্মের স্টেট রিসেট
+     
       setFormData({ from_name: '', user_email: '', user_phone: '', message: '' }); 
     })
     .catch((error) => {
@@ -102,10 +102,7 @@ export default function Contact() {
           className="lg:col-span-5 space-y-8 text-center lg:text-left"
         >
           <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white/[0.02] border border-white/10 backdrop-blur-2xl group cursor-pointer hover:border-blue-500/30 transition-all duration-300">
-            <span className="relative flex h-2 w-2">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-              <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500 shadow-[0_0_10px_#10b981]"></span>
-            </span>
+            
             <span className="text-[10px] text-slate-400 font-mono uppercase tracking-[0.2em] group-hover:text-slate-200 transition-colors">Open for Collaboration</span>
           </div>
 

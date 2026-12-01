@@ -5,6 +5,7 @@ import HeroSection from "./Component/Hero/HeroSection"
 import OurProject from "./Component/Project/OurProject"
 import Services from "./Component/Services/Services"
 import MSelider from "./Component/Mselider/MSelider"
+import Tech from "./Component/Tech/Tech"
 
 
 
@@ -30,6 +31,10 @@ function App() {
           <>
           <Services/>
           </>
+            {/* <> 
+              <Tech/>
+            
+            </> */}
 
           <>
           <OurProject/>

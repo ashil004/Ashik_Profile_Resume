@@ -23,7 +23,7 @@ const staticServicesData = [
   },
   {
     id: 3,
-    iconName: "Sparkles",
+    iconName: "FileText",
     title: "3D Web Experiences",
     description: "Three.js এবং React Three Fiber (R3F) ব্যবহার করে ইন্টারেক্টিভ ও অ্যানিমেশনে ভরপুর একদম নেক্সট-লেভেল মডার্ন ৩D ওয়েবসাইট ডেভেলপমেন্ট।",
     tech: ["Three.js", "R3F", "GSAP", "Tailwind"],
@@ -68,7 +68,7 @@ export default function Services() {
        
         <div className="text-center max-w-2xl mx-auto mb-20 space-y-4">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/[0.02] border border-white/10 backdrop-blur-xl">
-            <span className="w-1.5 h-1.5 rounded-full bg-blue-400 animate-pulse" />
+           
             <span className="text-[10px] text-slate-400 font-mono uppercase tracking-[0.2em]">Interactive Services</span>
           </div>
           <h2 className="text-4xl md:text-5xl font-black tracking-tight leading-tight">

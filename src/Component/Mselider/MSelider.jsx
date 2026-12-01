@@ -37,7 +37,7 @@ export default function MSelider() {
             key={index} 
             className="text-xl md:text-2xl font-mono font-bold text-slate-400 hover:text-blue-400 transition-colors mx-16 cursor-pointer uppercase tracking-wider select-none inline-flex items-center"
           >
-            {title} <span className="text-blue-500/30 ml-12">✦</span>
+            {title} 
           </span>
         ))}
       </motion.div>

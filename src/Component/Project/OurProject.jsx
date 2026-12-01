@@ -67,7 +67,63 @@ const projectData = [
     liveLink: "https://nsmprivatelimited.com",
     githubLink: "https://github.com/ashil004/nsm-web-app",
     badgeColor: "bg-indigo-500/10 text-indigo-400 border-indigo-500/20"
+  },
+  {
+    id: 6,
+    title: "Info PR - কর্পোরেট পাবলিক রিলেশনস ও মিডিয়া ডিরেক্টরি প্ল্যাটফর্ম",
+    category: "Corporate PR & Media Directory",
+    image: "https://i.ibb.co.com/7Jgd925P/Screenshot-2026-12-01-141124.png",
+    description:
+      "Info PR-এর জন্য Next.js, Tailwind CSS ও Framer Motion দিয়ে আধুনিক রেসপন্সিভ ফ্রন্টএন্ড এবং NestJS ও MongoDB দিয়ে স্কেলেবল ব্যাকএন্ড ও ডিরেক্টরি সিস্টেম তৈরি করেছি। বাংলাদেশের মিডিয়া ডিরেক্টরি পরিচালনা, সার্চ/ফিল্টারিং এবং অ্যাডমিন প্যানেলের নিরাপত্তার জন্য কাস্টম JWT অথেনটিকেশন যুক্ত করা হয়েছে।",
+    tech: [
+      "Next.js",
+      "Tailwind CSS",
+      "Framer Motion",
+      "NestJS",
+      "MongoDB",
+      
+    ],
+    liveLink: "https://www.infoprbd.com/", 
+    githubLink: "https://github.com/ashil004/info_pr_bd", 
+    badgeColor: "bg-indigo-500/10 text-indigo-400 border-indigo-500/20"
+  },
+  {
+    id: 7,
+    title: "Tech Solution - ওয়েব, মোবাইল অ্যাপ্লিকেশন ও ডিজিটাল মার্কেটিং এজেন্সি",
+    category: "Digital Agency & Web Platform",
+    image: "https://i.ibb.co.com/nqyYBckZ/Screenshot-2026-12-01-144631.png", 
+    description:
+      "Tech Solution-এর জন্য আধুনিক ওয়েব প্ল্যাটফর্ম তৈরি করেছি যেখানে ওয়েব ও মোবাইল অ্যাপ্লিকেশন, সফটওয়্যার ডেভেলপমেন্ট, গ্রাফিক ডিজাইন ও ব্র্যান্ডিং এবং ডেটা-নির্ভর ডিজিটাল মার্কেটিং ও SEO সেবাগুলো সুসংগঠিতভাবে উপস্থাপন করা হয়েছে। পাশাপাশি অর্গানাইজেশনাল হায়ারার্কি এবং সরাসরি যোগাযোগ ও ইনকোয়ারির সুবিধা যুক্ত করা হয়েছে।",
+    tech: [
+      "React / Next.js",
+      "Tailwind CSS",
+      "Responsive UI",
+      "SEO & Analytics",
+      "Contact & Lead Form"
+    ],
+    liveLink: "https://www.tech-solution-rajshahi.com/",
+    githubLink: "https://github.com/ashil004/tech_sulotion",
+    badgeColor: "bg-indigo-500/10 text-indigo-400 border-indigo-500/20"
+  },
+ {
+    id: 8,
+    title: "কোথায় আছি (Kothayachi) - পরীক্ষার সেন্টার ও যাতায়াত গাইড",
+    category: "EdTech & Transit Guide Platform",
+    image: "https://i.ibb.co.com/BV9J2236/Screenshot-2026-12-01-145715.png",
+    description:
+      "জব ও ভর্তি পরীক্ষার্থীদের জন্য Next.js, TypeScript ও Tailwind CSS দিয়ে তৈরি একটি পূর্ণাঙ্গ পরীক্ষার সেন্টার ও যাতায়াত গাইড প্ল্যাটফর্ম। এতে রোল নম্বর দিয়ে পরীক্ষার কেন্দ্র অনুসন্ধান, ঢাকার জনপ্রিয় বাস রুট ও ভাড়া ফাইন্ডার, জরুরি হেল্পলাইন নম্বর এবং পরীক্ষার্থীদের জন্য সময় ব্যবস্থাপনা ও যাতায়াত টিপস যুক্ত করা হয়েছে।",
+    tech: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Exam Roll Search",
+      "Route & Fare Finder"
+    ],
+    liveLink: "https://www.kothayachi.site/",
+    githubLink: "https://github.com/ashil004/bus_job_plan", 
+    badgeColor: "bg-indigo-500/10 text-indigo-400 border-indigo-500/20"
   }
+  
 ];
 
 export default function OurProject() {

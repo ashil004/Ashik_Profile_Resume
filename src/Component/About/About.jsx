@@ -40,7 +40,7 @@ export default function About() {
           className="mb-16 text-center md:text-left"
         >
           <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 backdrop-blur-md mb-4">
-            <span className="w-2 h-2 rounded-full bg-blue-500 animate-pulse" />
+            
             <span className="text-xs text-blue-300 font-mono uppercase tracking-widest">who am i</span>
           </div>
           <h2 className="text-4xl md:text-6xl font-black tracking-tight">
